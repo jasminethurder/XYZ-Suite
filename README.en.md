@@ -76,13 +76,16 @@ All written in SwiftUI, free and open source, built for both Apple silicon and I
 
 ## How they fit together
 
+Read, annotate and cite papers in PaperReader, write your own in TeXFlow, and let FanPilot run the fans on your curve through long translations and builds.
+
 ```mermaid
 flowchart LR
-    arxiv(["arXiv papers"]) -->|"import · translate · read"| PR["📄 XYZ PaperReader"]
-    PR -->|"notes · BibTeX citations"| TF["✍️ XYZ TeXFlow"]
-    TF -->|"compiled on save"| pdf(["your paper's PDF"])
-    FP["🌀 XYZ FanPilot"] -.->|"runs the fans on your curve<br/>during long translations and builds"| PR
-    FP -.-> TF
+    arxiv(["arXiv papers"]) -->|"import · translate"| PR
+    subgraph fan ["🌀 XYZ FanPilot: fans on your curve"]
+        direction LR
+        PR["📄 XYZ PaperReader<br/>read"] -->|"notes · citations"| TF["✍️ XYZ TeXFlow<br/>write"]
+    end
+    TF -->|"compiled on save"| pdf(["your PDF"])
 ```
 
 | | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot |

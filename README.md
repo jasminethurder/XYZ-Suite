@@ -74,13 +74,16 @@
 
 ## 三个软件怎么配合
 
+在 PaperReader 里读论文、记笔记、复制引用，到 TeXFlow 里写成论文；长时间翻译和编译时，FanPilot 按你设好的曲线控制风扇。
+
 ```mermaid
 flowchart LR
-    arxiv(["arXiv 论文"]) -->|"导入 · 翻译 · 精读"| PR["📄 XYZ PaperReader"]
-    PR -->|"笔记 · BibTeX 引用"| TF["✍️ XYZ TeXFlow"]
-    TF -->|"保存即编译"| pdf(["你的论文 PDF"])
-    FP["🌀 XYZ FanPilot"] -.->|"长时间翻译、编译时<br/>按你的曲线控制风扇"| PR
-    FP -.-> TF
+    arxiv(["arXiv 论文"]) -->|"导入 · 翻译"| PR
+    subgraph fan ["🌀 XYZ FanPilot：按你的曲线控制风扇"]
+        direction LR
+        PR["📄 XYZ PaperReader<br/>读论文"] -->|"笔记 · 引用"| TF["✍️ XYZ TeXFlow<br/>写论文"]
+    end
+    TF -->|"保存即编译"| pdf(["论文 PDF"])
 ```
 
 | | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot |
