@@ -1,0 +1,137 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+  <img src="assets/banner-light.jpg" width="100%" alt="XYZ Suite: XYZ PaperReader, XYZ TeXFlow and XYZ FanPilot">
+</picture>
+
+[简体中文](README.md) · **English**
+
+Three native macOS apps for research work: read papers, write them, and keep the Mac quiet while it works.<br>
+All written in SwiftUI, free and open source, built for both Apple silicon and Intel, with one-click updates.
+
+[The apps](#the-apps) · [How they fit together](#how-they-fit-together) · [Install](#install) · [Requirements](#requirements) · [Build from source](#build-from-source)
+
+</div>
+
+> XYZ 全家桶 (“the whole XYZ family”) is the Chinese name of the suite. The apps' interface is in Simplified Chinese; menu and button names below are given in Chinese with an English gloss.
+
+## The apps
+
+| | App | What it does | Latest |
+|:-:|---|---|:-:|
+| <a href="https://github.com/jasminethurder/XYZ-PaperReader"><img src="assets/icon-paperreader.png" width="64" alt="XYZ PaperReader icon"></a> | **[XYZ PaperReader](https://github.com/jasminethurder/XYZ-PaperReader)** | Paper reader: paste an arXiv link, get a Chinese PDF that keeps the original layout, read the two side by side, and ask questions as you go | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-PaperReader?label=&color=7B6CF0)](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest) |
+| <a href="https://github.com/jasminethurder/XYZ-TeXFlow"><img src="assets/icon-texflow.png" width="64" alt="XYZ TeXFlow icon"></a> | **[XYZ TeXFlow](https://github.com/jasminethurder/XYZ-TeXFlow)** | LaTeX editor: source on the left, PDF on the right, compiled on save; compile errors explained in plain Chinese; Codex edits that you accept one by one | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-TeXFlow?label=&color=3B5BD9)](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest) |
+| <a href="https://github.com/jasminethurder/XYZ-FanPilot"><img src="assets/icon-fanpilot.png" width="64" alt="XYZ FanPilot icon"></a> | **[XYZ FanPilot](https://github.com/jasminethurder/XYZ-FanPilot)** | Fan control and temperature monitor: an editable temperature → fan speed curve, lives in the menu bar, uses almost no power in the background | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-FanPilot?label=&color=3E8FA8)](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest) |
+
+---
+
+## <img src="assets/icon-paperreader.png" width="34" align="top" alt=""> XYZ PaperReader
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/paperreader/home-en.webp">
+  <source type="image/avif" srcset="assets/paperreader/home-en.avif">
+  <img src="assets/paperreader/home-en.webp" alt="Animation: the mountains on the desk change from morning to night; the bookshelf gives every paper its own cover; opening one starts reading">
+</picture>
+
+- **Import and translate in one click**: arXiv links, paper pages, technical reports and local PDFs. It translates the LaTeX source and recompiles it, so the Chinese PDF keeps the layout, math and figures.
+- **Side-by-side reading**: original, Chinese, side by side and paragraph-by-paragraph bilingual modes, with paragraphs aligned as you scroll; selection translation, citation cards, highlights and notes.
+- **Close reading and chat**: one page on the problem, method and limitations; key facts in chat answers carry their source, and a click jumps back to it.
+- **Research radar and library**: describe a research direction in one sentence and get recent work worth reading from arXiv, Hugging Face and official blogs; venue, CCF rank and citation counts; citations in GB/T 7714, APA and BibTeX.
+
+**[Full description and more demos →](https://github.com/jasminethurder/XYZ-PaperReader/blob/main/README.en.md)**　·　**[Download](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest)**
+
+## <img src="assets/icon-texflow.png" width="34" align="top" alt=""> XYZ TeXFlow
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/texflow-dark.png">
+  <img src="assets/texflow-light.png" alt="Screenshot: XYZ TeXFlow with LaTeX source on the left and the compiled PDF on the right; the toolbar reports a successful compile in 0.5 s; the colours are the original Xuan theme (Moye in dark mode)">
+</picture>
+
+- **Compiled on save**: uses the TeX Live on your Mac (`latexmk`), so the output matches the command line; picks pdfLaTeX, XeLaTeX or LuaLaTeX by itself and handles multi-file projects.
+- **Errors explained**: common errors come with an explanation and a suggested fix in Chinese; error lines are marked, and ⌘' steps through them.
+- **PDF preview with SyncTeX**: stays where you were after each compile; ⇧⌘J jumps from source to PDF, ⌘-click in the PDF jumps back.
+- **Codex chat**: say what to change, Codex edits a copy of the project, and every change is listed for you to accept or reject.
+- **11 editor themes**, each in light and dark, including the original “Xuan · Moye” (宣纸 · 墨夜) and “Celadon” (青瓷).
+
+**[Full description (Chinese) →](https://github.com/jasminethurder/XYZ-TeXFlow)**　·　**[Download](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest)**
+
+## <img src="assets/icon-fanpilot.png" width="34" align="top" alt=""> XYZ FanPilot
+
+<table>
+  <tr>
+    <td width="72%"><img src="assets/fanpilot-curve.png" alt="Screenshot: the temperature curve editor, CPU temperature across and fan speed up, with a green dot at the current temperature and five control points listed below"></td>
+    <td width="28%"><img src="assets/fanpilot-menubar.png" alt="Screenshot: the menu bar panel with both fans, CPU/GPU/SSD/battery temperatures and the five presets"></td>
+  </tr>
+</table>
+
+- **Three modes**: leave it to macOS, a fixed speed, or a temperature curve. Drag the curve's points to edit it; Silent, Balanced and Performance presets are built in.
+- **Temperature monitor**: reads every SMC temperature sensor (CPU, GPU, SSD, battery and more), with sparklines and 1–60 minutes of history.
+- **Lives in the menu bar**: shows temperature and fan speed, and switches presets in one click; with the window closed it uses about 0.1–0.3% CPU.
+- **Safe by default**: the fans go back to macOS when the app quits or crashes, when the lid closes and before sleep; at 98 °C on any CPU/GPU sensor the fans go to full speed.
+
+**[Full description (Chinese) →](https://github.com/jasminethurder/XYZ-FanPilot)**　·　**[Download](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest)**
+
+---
+
+## How they fit together
+
+```mermaid
+flowchart LR
+    arxiv(["arXiv papers"]) -->|"import · translate · read"| PR["📄 XYZ PaperReader"]
+    PR -->|"notes · BibTeX citations"| TF["✍️ XYZ TeXFlow"]
+    TF -->|"compiled on save"| pdf(["your paper's PDF"])
+    FP["🌀 XYZ FanPilot"] -.->|"runs the fans on your curve<br/>during long translations and builds"| PR
+    FP -.-> TF
+```
+
+| | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot |
+|---|:-:|:-:|:-:|
+| One-click updates | ✅ | ✅ | ✅ |
+| Apple silicon | ✅ | ✅ | ✅ |
+| Intel | ✅ | ✅ not tested on hardware | ✅ not tested on hardware |
+| Needs TeX | to build the Chinese PDF | yes | — |
+| Needs Codex | for the AI features | for Codex chat (optional) | — |
+| Admin password | — | — | once, to install the fan helper |
+
+## Install
+
+Each app's latest release has one zip for both Apple silicon and Intel:
+
+| App | Download |
+|---|---|
+| XYZ PaperReader | [Releases › latest](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest) (`XYZ-PaperReader-<version>-macOS-universal.zip`) |
+| XYZ TeXFlow | [XYZ-TeXFlow.zip](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest/download/XYZ-TeXFlow.zip) |
+| XYZ FanPilot | [XYZ-FanPilot.zip](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest/download/XYZ-FanPilot.zip) |
+
+1. Unzip and drag the app into Applications.
+2. The apps are not notarized by Apple. If macOS blocks one the first time, open System Settings → Privacy & Security and click “Open Anyway” near the bottom. If it says the app is damaged, run this in Terminal and open it again:
+
+   ```bash
+   xattr -dr com.apple.quarantine "/Applications/XYZ PaperReader.app" "/Applications/XYZ TeXFlow.app" "/Applications/XYZ FanPilot.app"
+   ```
+
+3. After that there is nothing more to download by hand: each app checks for updates once a day, and 立即更新 (Update Now) downloads, verifies, replaces and reopens it.
+
+## Requirements
+
+- macOS 14 Sonoma or later.
+- **TeX**: needed by PaperReader to build the Chinese PDF and by TeXFlow to compile. [MacTeX](https://www.tug.org/mactex/) is recommended.
+- **Codex** (optional): PaperReader's translation, close reading and chat, and TeXFlow's Codex chat call models through the Codex on your Mac, using your own ChatGPT / Codex subscription. The ChatGPT desktop app is enough, or install it with `npm i -g @openai/codex`.
+- **XYZ FanPilot**: reading temperatures needs no permissions; controlling the fans needs a small helper that runs as root, installed once with your admin password.
+
+## Build from source
+
+All three apps are Swift packages and need only Xcode or the Command Line Tools:
+
+```bash
+git clone https://github.com/jasminethurder/XYZ-PaperReader.git
+git clone https://github.com/jasminethurder/XYZ-TeXFlow.git
+git clone https://github.com/jasminethurder/XYZ-FanPilot.git
+```
+
+Each repository's README has the exact build, test and release commands.
+
+## License
+
+The three apps and this repository are released under the [MIT License](LICENSE).

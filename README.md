@@ -1,0 +1,158 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+  <img src="assets/banner-light.jpg" width="100%" alt="XYZ 全家桶：XYZ PaperReader、XYZ TeXFlow、XYZ FanPilot">
+</picture>
+
+**简体中文** · [English](README.en.md)
+
+三个原生 macOS 小工具，从读论文、写论文，到让电脑安静地干活。<br>
+都用 SwiftUI 写成，开源免费，同时支持 Apple 芯片和 Intel，有新版本时一键更新。
+
+[软件一览](#软件一览) · [怎么配合](#三个软件怎么配合) · [安装](#安装) · [系统要求](#系统要求) · [从源码构建](#从源码构建)
+
+</div>
+
+## 软件一览
+
+| | 软件 | 做什么 | 最新版本 |
+|:-:|---|---|:-:|
+| <a href="https://github.com/jasminethurder/XYZ-PaperReader"><img src="assets/icon-paperreader.png" width="64" alt="XYZ PaperReader 图标"></a> | **[XYZ PaperReader](https://github.com/jasminethurder/XYZ-PaperReader)** | 论文阅读器：粘贴 arXiv 链接，得到保留原版式的中文 PDF，对照着读，边读边问 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-PaperReader?label=&color=7B6CF0)](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest) |
+| <a href="https://github.com/jasminethurder/XYZ-TeXFlow"><img src="assets/icon-texflow.png" width="64" alt="XYZ TeXFlow 图标"></a> | **[XYZ TeXFlow](https://github.com/jasminethurder/XYZ-TeXFlow)** | LaTeX 编辑器：左边写源码，右边看 PDF，保存即编译；用中文解释编译错误；Codex 改稿逐处由你确认 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-TeXFlow?label=&color=3B5BD9)](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest) |
+| <a href="https://github.com/jasminethurder/XYZ-FanPilot"><img src="assets/icon-fanpilot.png" width="64" alt="XYZ FanPilot 图标"></a> | **[XYZ FanPilot](https://github.com/jasminethurder/XYZ-FanPilot)** | 风扇控制与温度监控：可编辑的“温度 → 转速”曲线，菜单栏常驻，后台几乎不耗电 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-FanPilot?label=&color=3E8FA8)](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest) |
+
+---
+
+## <img src="assets/icon-paperreader.png" width="34" align="top" alt=""> XYZ PaperReader
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/paperreader/home-zh.webp">
+  <source type="image/avif" srcset="assets/paperreader/home-zh.avif">
+  <img src="assets/paperreader/home-zh.webp" alt="动图：案头的远山从早晨变到夜晚；切到书架，每篇论文有自己的封面；点一本，书翻开就能读">
+</picture>
+
+- **一键导入、一键翻译**：arXiv 链接、论文网页、技术报告和本地 PDF 都能导入。翻译的是 LaTeX 源码，再重新编译，所以中文 PDF 保留原来的版式、公式和图表。
+- **对照阅读**：原文、中文、左右对照、逐段双语四种模式，对照时按段落对齐滚动；划词翻译、引用卡片、高亮和批注。
+- **AI 精读和对话**：一页讲清问题、方法和局限；对话里的关键事实带出处，点一下跳回原文。
+- **领域追踪和文献管理**：一句话建一个研究方向，从 arXiv、Hugging Face 和官方博客里挑出最近值得读的；标出会议、CCF 等级和被引次数，复制 GB/T 7714、APA、BibTeX 引用。
+
+**[完整介绍和更多演示 →](https://github.com/jasminethurder/XYZ-PaperReader)**　·　**[下载](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest)**
+
+## <img src="assets/icon-texflow.png" width="34" align="top" alt=""> XYZ TeXFlow
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/texflow-dark.png">
+  <img src="assets/texflow-light.png" alt="截图：XYZ TeXFlow 左边是 LaTeX 源码，右边是编译好的 PDF，顶部显示编译成功 0.5 秒；配色是原创主题宣纸（深色模式下显示墨夜）">
+</picture>
+
+- **保存即编译**：用你电脑上的 TeX Live（`latexmk`）编译，结果和命令行一致；自动判断用 pdfLaTeX、XeLaTeX 还是 LuaLaTeX，支持多文件项目。
+- **中文错误提示**：常见错误都附有中文解释和修改建议，出错行标红，⌘' 依次跳到每个问题。
+- **PDF 预览和 SyncTeX**：重新编译后停在原来的位置；⇧⌘J 从源码跳到 PDF，在 PDF 上 ⌘+点击跳回源码。
+- **Codex 对话**：用中文说要改什么，Codex 在项目副本里修改，改动按处列出，你逐处接受或拒绝。
+- **11 套编辑器主题**：每套都有浅色和深色两版，包括 XYZ 原创的“宣纸 · 墨夜”和“青瓷”。
+
+**[完整介绍 →](https://github.com/jasminethurder/XYZ-TeXFlow)**　·　**[下载](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest)**
+
+## <img src="assets/icon-fanpilot.png" width="34" align="top" alt=""> XYZ FanPilot
+
+<table>
+  <tr>
+    <td width="72%"><img src="assets/fanpilot-curve.png" alt="截图：风扇控制页的温度曲线编辑器，横轴是 CPU 温度，纵轴是风扇转速，绿点标出当前温度对应的转速；下方列出五个控制点"></td>
+    <td width="28%"><img src="assets/fanpilot-menubar.png" alt="截图：菜单栏面板，显示两个风扇的转速、CPU/GPU/SSD/电池温度，以及系统自动、静音、均衡、性能、全速五个预设"></td>
+  </tr>
+</table>
+
+- **三种模式**：交给系统、固定转速、按温度曲线自动调节。曲线直接拖动控制点编辑，内置静音、均衡、性能三个预设。
+- **温度监控**：读取全部 SMC 温度传感器（CPU、GPU、SSD、电池等），带走势图和最近 1–60 分钟的历史曲线。
+- **菜单栏常驻**：显示温度和转速，展开面板一键切换预设；窗口关闭后后台 CPU 占用约 0.1–0.3%。
+- **安全**：退出、崩溃、合盖或睡眠前，风扇自动交还 macOS；CPU/GPU 达到 98°C 时强制全速。
+
+**[完整介绍 →](https://github.com/jasminethurder/XYZ-FanPilot)**　·　**[下载](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest)**
+
+---
+
+## 三个软件怎么配合
+
+```mermaid
+flowchart LR
+    arxiv(["arXiv 论文"]) -->|"导入 · 翻译 · 精读"| PR["📄 XYZ PaperReader"]
+    PR -->|"笔记 · BibTeX 引用"| TF["✍️ XYZ TeXFlow"]
+    TF -->|"保存即编译"| pdf(["你的论文 PDF"])
+    FP["🌀 XYZ FanPilot"] -.->|"长时间翻译、编译时<br/>按你的曲线控制风扇"| PR
+    FP -.-> TF
+```
+
+| | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot |
+|---|:-:|:-:|:-:|
+| 一键更新 | ✅ | ✅ | ✅ |
+| Apple 芯片 | ✅ | ✅ | ✅ |
+| Intel | ✅ | ✅ 未实测 | ✅ 未实测 |
+| 需要 TeX | 生成中文 PDF 时需要 | 需要 | — |
+| 需要 Codex | AI 功能需要 | 对话功能需要（可选） | — |
+| 需要管理员密码 | — | — | 安装风扇助手时输入一次 |
+
+## 安装
+
+每个软件的 Release 里都有一个同时支持 Apple 芯片和 Intel 的 zip：
+
+| 软件 | 下载 |
+|---|---|
+| XYZ PaperReader | [Releases › 最新版](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest)（`XYZ-PaperReader-版本号-macOS-universal.zip`） |
+| XYZ TeXFlow | [XYZ-TeXFlow.zip](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest/download/XYZ-TeXFlow.zip) |
+| XYZ FanPilot | [XYZ-FanPilot.zip](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest/download/XYZ-FanPilot.zip) |
+
+1. 解压后把应用拖进“应用程序”文件夹。
+2. 这些应用没有经过 Apple 公证。第一次打开被系统拦下时，打开“系统设置 → 隐私与安全性”，在页面下方点“仍要打开”。如果提示“已损坏”，在终端运行下面的命令后再打开：
+
+   ```bash
+   xattr -dr com.apple.quarantine "/Applications/XYZ PaperReader.app" "/Applications/XYZ TeXFlow.app" "/Applications/XYZ FanPilot.app"
+   ```
+
+3. 以后不用再手动下载：三个软件每天会检查一次更新，有新版本时点“立即更新”，会自动下载、校验、替换并重新打开。
+
+<details>
+<summary><b>让 Codex 帮你装</b>（把这段提示词发给另一台 Mac 上的 Codex）</summary>
+
+```text
+帮我在这台 Mac 上安装 XYZ 系列的三个软件。它们都在公开的 GitHub 仓库里，每个仓库最新的 Release 里都有一个同时支持 Apple 芯片和 Intel 的 zip 安装包：
+- XYZ PaperReader：https://github.com/jasminethurder/XYZ-PaperReader
+- XYZ TeXFlow：https://github.com/jasminethurder/XYZ-TeXFlow
+- XYZ FanPilot：https://github.com/jasminethurder/XYZ-FanPilot
+
+请按下面的步骤做：
+1. 用 sw_vers 确认 macOS 是 14 或更高版本；版本不够就停下来告诉我。
+2. 对每个仓库，从 https://api.github.com/repos/jasminethurder/<仓库名>/releases/latest 找到 .zip 安装包（TeXFlow 和 FanPilot 的 Release 里还各有一个 update.json，那是给自动更新用的，不用下载），下载到一个新建的临时目录，用 ditto -x -k 解压。
+3. 把解压出来的 .app 原样复制到 /Applications，不要改名。如果 /Applications 里已经有同一个软件的旧版（包括改名前的 "Paper Reader.app"、"TeXFlow.app"、"FanPilot.app"），先退出它，再把旧版移到废纸篓，不要直接删除。
+4. 这些应用没有经过 Apple 公证。复制完后对每个 .app 运行 xattr -dr com.apple.quarantine，再用 open 打开一次，确认能正常启动。
+5. 只有在某个安装包下载失败或打不开时，才改为 git clone 那个仓库，按它 README 里“从源码构建”一节构建，再把 build/ 里生成的 .app 复制到 /Applications。构建需要 Command Line Tools；没装的话告诉我运行 xcode-select --install，不要替我点安装窗口。
+6. 不要替我输入任何密码。XYZ FanPilot 控制风扇需要安装一个特权助手：打开应用后，告诉我去概览页点“安装助手”，管理员密码由我自己输入。
+7. 依赖只检查、不安装：看看有没有 TeX（latexmk、xelatex）和 Codex 命令行（codex），然后告诉我缺什么、怎么装，由我决定装不装。PaperReader 和 TeXFlow 生成 PDF 需要 TeX，AI 功能需要 Codex。
+8. 最后列出每个应用的安装路径和版本号，以及还需要我手动做的事。
+```
+
+</details>
+
+## 系统要求
+
+- macOS 14 Sonoma 或更高版本。
+- **TeX**：PaperReader 生成中文 PDF、TeXFlow 编译都需要。推荐安装 [MacTeX](https://www.tug.org/mactex/)。
+- **Codex**（可选）：PaperReader 的翻译、精读、对话和 TeXFlow 的 Codex 对话通过本机的 Codex 调用模型，用的是你自己的 ChatGPT / Codex 订阅。装了 ChatGPT 桌面版就能用，也可以运行 `npm i -g @openai/codex` 安装。
+- **XYZ FanPilot**：读取温度不需要任何权限；控制风扇需要安装一个以 root 运行的小助手，安装时输入一次管理员密码。
+- 三个软件的界面都是简体中文。
+
+## 从源码构建
+
+三个软件都是 Swift Package，只需要 Xcode 或 Command Line Tools：
+
+```bash
+git clone https://github.com/jasminethurder/XYZ-PaperReader.git
+git clone https://github.com/jasminethurder/XYZ-TeXFlow.git
+git clone https://github.com/jasminethurder/XYZ-FanPilot.git
+```
+
+具体的构建、测试和发布命令见各仓库 README 的“从源码构建”一节。
+
+## 许可证
+
+三个软件和本仓库都使用 [MIT 许可证](LICENSE)。
