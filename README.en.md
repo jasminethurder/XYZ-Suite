@@ -8,7 +8,7 @@
 [简体中文](README.md) · **English**
 
 Four native macOS apps: read papers, write them, keep the Mac quiet while it works, and tune and mix your own singing.<br>
-All written in SwiftUI, free and open source. The first three are built for both Apple silicon and Intel and update in one click; VocalStudio is built from source for now.
+All written in SwiftUI, free and open source, with one-click updates. VocalStudio runs on Apple silicon only; the other three are built for both Apple silicon and Intel.
 
 [The apps](#the-apps) · [How they fit together](#how-they-fit-together) · [Install](#install) · [Requirements](#requirements) · [Build from source](#build-from-source)
 
@@ -23,7 +23,7 @@ All written in SwiftUI, free and open source. The first three are built for both
 | <a href="https://github.com/jasminethurder/XYZ-PaperReader"><img src="assets/icon-paperreader.png" width="64" alt="XYZ PaperReader icon"></a> | **[XYZ PaperReader](https://github.com/jasminethurder/XYZ-PaperReader)** | Paper reader: paste an arXiv link, get a Chinese PDF that keeps the original layout, read the two side by side, and ask questions as you go | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-PaperReader?label=&color=7B6CF0)](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-TeXFlow"><img src="assets/icon-texflow.png" width="64" alt="XYZ TeXFlow icon"></a> | **[XYZ TeXFlow](https://github.com/jasminethurder/XYZ-TeXFlow)** | LaTeX editor: source on the left, PDF on the right, compiled on save; compile errors explained in plain Chinese; Codex edits that you accept one by one | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-TeXFlow?label=&color=3B5BD9)](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-FanPilot"><img src="assets/icon-fanpilot.png" width="64" alt="XYZ FanPilot icon"></a> | **[XYZ FanPilot](https://github.com/jasminethurder/XYZ-FanPilot)** | Fan control and temperature monitor: an editable temperature → fan speed curve, lives in the menu bar, uses almost no power in the background | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-FanPilot?label=&color=3E8FA8)](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest) |
-| <a href="https://github.com/jasminethurder/XYZ-VocalStudio"><img src="assets/icon-vocalstudio.png" width="64" alt="XYZ VocalStudio icon"></a> | **[XYZ VocalStudio](https://github.com/jasminethurder/XYZ-VocalStudio)** | Vocal tuning and mixing for your own singing: separates the voice from the backing track, fixes pitch, shapes the tone and reverb, and mixes it back in the style you like | No release yet<br>[Build from source](https://github.com/jasminethurder/XYZ-VocalStudio#从源码构建) |
+| <a href="https://github.com/jasminethurder/XYZ-VocalStudio"><img src="assets/icon-vocalstudio.png" width="64" alt="XYZ VocalStudio icon"></a> | **[XYZ VocalStudio](https://github.com/jasminethurder/XYZ-VocalStudio)** | Vocal tuning and mixing for your own singing: separates the voice from the backing track, fixes pitch, shapes the tone and reverb, and mixes it back in the style you like | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-VocalStudio?label=&color=3B75F5)](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest) |
 
 ---
 
@@ -77,18 +77,19 @@ All written in SwiftUI, free and open source. The first three are built for both
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/vocalstudio-dark.png">
-  <img src="assets/vocalstudio-light.png" alt="Screenshot: the XYZ VocalStudio main window, with the waveform of the whole song and the 温润贴耳 (“warm and close”) preset at the top; in the pitch editor the blue blocks are detected notes, the thin grey line is the sung pitch and the orange curve the corrected pitch; tuning settings on the right (dark interface in dark mode)">
+  <img src="assets/vocalstudio-light.png" alt="Screenshot: the XYZ VocalStudio main window, with the waveform of the whole song at the top and, below it, the clip lane keeping three clips with hatched gaps where parts were cut, 1:06 in total; in the pitch editor the blue blocks are detected notes, the thin grey line is the sung pitch and the orange curve the corrected pitch, with the cut opening dimmed; tuning settings on the right (dark interface in dark mode)">
 </picture>
 
 - **One step from recording to mix**: drop in a recording of your singing and it separates the voice from the backing track, finds the key and every note, and applies the default 温润贴耳 (“warm and close”) sound, ready to play.
 - **Natural pitch correction**: pulls each note toward pitch while keeping vibrato, slides and note endings, without changing the timbre; drag notes in the pitch editor to move them, or switch to the 电音 (hard-tune effect) style.
+- **Cut it like a video**: split the timeline into clips and delete what you don't want, such as silence at the start, an off-key line or a long instrumental break, or keep just one section to share. Voice, backing and tuning are cut together and crossfaded at the joins; the original recording is never touched, so anything cut can be restored.
 - **Tone, dynamics and space**: an EQ curve over a live spectrum, de-essing and harshness control, reverb and delay; on import it measures the recording and compensates for the microphone and room.
 - **8 built-in presets and A/B**: from “warm and close” to KTV-style big reverb in one click; comparisons with the original are level-matched.
-- **Ready to share**: automatic loudness (−12 LUFS by default) and true-peak limiting; export the full mix, the vocal, the tuned dry vocal or the backing track as WAV or M4A. Everything runs on your Mac, offline.
+- **Ready to share**: automatic loudness (−12 LUFS by default) and true-peak limiting; export the full mix, the vocal, the tuned dry vocal or the backing track as WAV or M4A. All processing happens on your Mac; it only goes online to check GitHub for updates.
 
-VocalStudio has no release and no automatic updates yet: build it from source (`./scripts/build-app.sh install`). It needs Apple silicon. Vocal/backing separation uses the open-source Demucs model; its Python environment and model are not shipped with the app, so you set them up once as described in [its README](https://github.com/jasminethurder/XYZ-VocalStudio#人声伴奏分离引擎) (Chinese). Without them you can still import a dry vocal and tune it.
+VocalStudio needs Apple silicon. Vocal/backing separation uses the open-source Demucs model; its Python environment and model are not in the download, so you set them up once as described in [its README](https://github.com/jasminethurder/XYZ-VocalStudio#人声伴奏分离引擎) (Chinese). Without them you can still import a dry vocal and tune it.
 
-**[Full description (Chinese) →](https://github.com/jasminethurder/XYZ-VocalStudio)**　·　**[Build from source](https://github.com/jasminethurder/XYZ-VocalStudio#从源码构建)**
+**[Full description (Chinese) →](https://github.com/jasminethurder/XYZ-VocalStudio)**　·　**[Download](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest)**
 
 ---
 
@@ -108,7 +109,7 @@ flowchart LR
 
 | | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot | XYZ VocalStudio |
 |---|:-:|:-:|:-:|:-:|
-| One-click updates | ✅ | ✅ | ✅ | no; pull and rebuild |
+| One-click updates | ✅ | ✅ | ✅ | ✅ |
 | Apple silicon | ✅ | ✅ | ✅ | ✅ |
 | Intel | ✅ | ✅ not tested on hardware | ✅ not tested on hardware | not supported |
 | Needs TeX | to build the Chinese PDF | yes | — | — |
@@ -118,34 +119,23 @@ flowchart LR
 
 ## Install
 
-The latest releases of PaperReader, TeXFlow and FanPilot each have one zip for both Apple silicon and Intel (VocalStudio has no release yet; see [the end of this section](#build-xyz-vocalstudio-from-source)):
+Each app's latest release has one zip. PaperReader, TeXFlow and FanPilot are built for both Apple silicon and Intel; VocalStudio is for Apple silicon only:
 
 | App | Download |
 |---|---|
 | XYZ PaperReader | [Releases › latest](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest) (`XYZ-PaperReader-<version>-macOS-universal.zip`) |
 | XYZ TeXFlow | [XYZ-TeXFlow.zip](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest/download/XYZ-TeXFlow.zip) |
 | XYZ FanPilot | [XYZ-FanPilot.zip](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest/download/XYZ-FanPilot.zip) |
+| XYZ VocalStudio | [XYZ-VocalStudio.zip](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest/download/XYZ-VocalStudio.zip) (Apple silicon only) |
 
 1. Unzip and drag the app into Applications.
 2. The apps are not notarized by Apple. If macOS blocks one the first time, open System Settings → Privacy & Security and click “Open Anyway” near the bottom. If it says the app is damaged, run this in Terminal and open it again:
 
    ```bash
-   xattr -dr com.apple.quarantine "/Applications/XYZ PaperReader.app" "/Applications/XYZ TeXFlow.app" "/Applications/XYZ FanPilot.app"
+   xattr -dr com.apple.quarantine "/Applications/XYZ PaperReader.app" "/Applications/XYZ TeXFlow.app" "/Applications/XYZ FanPilot.app" "/Applications/XYZ VocalStudio.app"
    ```
 
-3. After that there is nothing more to download by hand: each of these three apps checks for updates once a day, and 立即更新 (Update Now) downloads, verifies, replaces and reopens it.
-
-### Build XYZ VocalStudio from source
-
-VocalStudio has no release and no automatic updates yet. On a Mac with Apple silicon and the Command Line Tools (`xcode-select --install`), run:
-
-```bash
-git clone https://github.com/jasminethurder/XYZ-VocalStudio.git
-cd XYZ-VocalStudio
-./scripts/build-app.sh install
-```
-
-This builds the app and installs it in Applications, moving any older copy to the Trash first. To update, run `git pull` in that folder and the same command again. Set up the Demucs environment for vocal separation once, as described in [its README](https://github.com/jasminethurder/XYZ-VocalStudio#人声伴奏分离引擎) (Chinese).
+3. After that there is nothing more to download by hand: each app checks for updates once a day, and 立即更新 (Update Now) downloads, verifies, replaces and reopens it. VocalStudio has one-click updates from 1.1.0; a 1.0.0 built from source has to be replaced by hand once, and projects, presets and settings are kept.
 
 ## Requirements
 

@@ -8,7 +8,7 @@
 **简体中文** · [English](README.en.md)
 
 四个原生 macOS 小工具，从读论文、写论文、让电脑安静地干活，到给自己唱的歌修音混音。<br>
-都用 SwiftUI 写成，开源免费。前三个同时支持 Apple 芯片和 Intel，有新版本时一键更新；VocalStudio 目前要从源码构建。
+都用 SwiftUI 写成，开源免费，有新版本时一键更新。除了 VocalStudio 只支持 Apple 芯片，其余三个同时支持 Apple 芯片和 Intel。
 
 [软件一览](#软件一览) · [怎么配合](#四个软件怎么配合) · [安装](#安装) · [系统要求](#系统要求) · [从源码构建](#从源码构建)
 
@@ -21,7 +21,7 @@
 | <a href="https://github.com/jasminethurder/XYZ-PaperReader"><img src="assets/icon-paperreader.png" width="64" alt="XYZ PaperReader 图标"></a> | **[XYZ PaperReader](https://github.com/jasminethurder/XYZ-PaperReader)** | 论文阅读器：粘贴 arXiv 链接，得到保留原版式的中文 PDF，对照着读，边读边问 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-PaperReader?label=&color=7B6CF0)](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-TeXFlow"><img src="assets/icon-texflow.png" width="64" alt="XYZ TeXFlow 图标"></a> | **[XYZ TeXFlow](https://github.com/jasminethurder/XYZ-TeXFlow)** | LaTeX 编辑器：左边写源码，右边看 PDF，保存即编译；用中文解释编译错误；Codex 改稿逐处由你确认 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-TeXFlow?label=&color=3B5BD9)](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-FanPilot"><img src="assets/icon-fanpilot.png" width="64" alt="XYZ FanPilot 图标"></a> | **[XYZ FanPilot](https://github.com/jasminethurder/XYZ-FanPilot)** | 风扇控制与温度监控：可编辑的“温度 → 转速”曲线，菜单栏常驻，后台几乎不耗电 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-FanPilot?label=&color=3E8FA8)](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest) |
-| <a href="https://github.com/jasminethurder/XYZ-VocalStudio"><img src="assets/icon-vocalstudio.png" width="64" alt="XYZ VocalStudio 图标"></a> | **[XYZ VocalStudio](https://github.com/jasminethurder/XYZ-VocalStudio)** | 唱歌修音混音：自动分开人声和伴奏，修音准、调音色、加混响，按喜欢的风格混好导出 | 还没有 Release<br>[从源码构建](https://github.com/jasminethurder/XYZ-VocalStudio#从源码构建) |
+| <a href="https://github.com/jasminethurder/XYZ-VocalStudio"><img src="assets/icon-vocalstudio.png" width="64" alt="XYZ VocalStudio 图标"></a> | **[XYZ VocalStudio](https://github.com/jasminethurder/XYZ-VocalStudio)** | 唱歌修音混音：自动分开人声和伴奏，修音准、调音色、加混响，按喜欢的风格混好导出 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-VocalStudio?label=&color=3B75F5)](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest) |
 
 ---
 
@@ -75,18 +75,19 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/vocalstudio-dark.png">
-  <img src="assets/vocalstudio-light.png" alt="截图：XYZ VocalStudio 主窗口，顶部是整首歌的波形和预设“温润贴耳”，中间的音高编辑器里蓝色音块是识别出的音符，灰色细线是原始音高、橙色曲线是修音后的音高，右边是修音参数（深色模式下显示深色界面）">
+  <img src="assets/vocalstudio-light.png" alt="截图：XYZ VocalStudio 主窗口，顶部是整首歌的波形，下面的剪辑轨上留了 3 个片段，删掉的部分是斜线空隙，成品 1:06；中间的音高编辑器里蓝色音块是识别出的音符，灰色细线是原始音高、橙色曲线是修音后的音高，删掉的开头压暗了；右边是修音参数（深色模式下显示深色界面）">
 </picture>
 
 - **一键处理**：拖入唱歌录音，自动分离人声和伴奏，识别调性和每个音符，套上默认的“温润贴耳”效果，马上就能试听。
 - **自然修音**：把每个音往准的位置拉，保留颤音、滑音和尾音，音色不变；在音高编辑器里直接拖动音块改音，也有“电音效果”模式。
+- **像剪视频一样剪辑**：在时间轴上拆分、删除片段，去掉开头的空白、跑调的一句或很长的间奏，也可以只留一段发布。人声、伴奏和修音一起剪，接缝自动交叉淡化；原始录音不动，删掉的部分随时能恢复。
 - **音色、动态和空间**：带实时频谱的 EQ 曲线，齿音和刺耳控制，混响和延迟；导入时按录音自动补偿麦克风和环境的差别。
 - **8 个内置预设和 A/B 对比**：从“温润贴耳”到“KTV 大混响”一键切换；和原声对比时两边音量自动对齐。
-- **导出就能发**：自动响度（默认 -12 LUFS）和真峰值限幅；导出完整混音、人声、修音后的干声或伴奏，WAV 或 M4A。全部在本机处理，不联网。
+- **导出就能发**：自动响度（默认 -12 LUFS）和真峰值限幅；导出完整混音、人声、修音后的干声或伴奏，WAV 或 M4A。处理全部在本机完成，只有检查更新时会访问 GitHub。
 
-VocalStudio 还没有 Release，也没有自动更新，需要从源码构建（`./scripts/build-app.sh install`），只支持 Apple 芯片。人声/伴奏分离用开源的 Demucs 模型，它的 Python 环境和模型不随软件分发，要按[它的 README](https://github.com/jasminethurder/XYZ-VocalStudio#人声伴奏分离引擎) 自己准备一次；不准备也能导入干声修音。
+VocalStudio 只支持 Apple 芯片。人声/伴奏分离用开源的 Demucs 模型，它的 Python 环境和模型不在安装包里，要按[它的 README](https://github.com/jasminethurder/XYZ-VocalStudio#人声伴奏分离引擎) 自己准备一次；不准备也能导入干声修音。
 
-**[完整介绍 →](https://github.com/jasminethurder/XYZ-VocalStudio)**　·　**[从源码构建](https://github.com/jasminethurder/XYZ-VocalStudio#从源码构建)**
+**[完整介绍 →](https://github.com/jasminethurder/XYZ-VocalStudio)**　·　**[下载](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest)**
 
 ---
 
@@ -106,7 +107,7 @@ flowchart LR
 
 | | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot | XYZ VocalStudio |
 |---|:-:|:-:|:-:|:-:|
-| 一键更新 | ✅ | ✅ | ✅ | 没有，拉取新代码后重新构建 |
+| 一键更新 | ✅ | ✅ | ✅ | ✅ |
 | Apple 芯片 | ✅ | ✅ | ✅ | ✅ |
 | Intel | ✅ | ✅ 未实测 | ✅ 未实测 | 不支持 |
 | 需要 TeX | 生成中文 PDF 时需要 | 需要 | — | — |
@@ -116,56 +117,46 @@ flowchart LR
 
 ## 安装
 
-PaperReader、TeXFlow 和 FanPilot 的 Release 里都有一个同时支持 Apple 芯片和 Intel 的 zip（VocalStudio 还没有 Release，见[本节最后](#从源码安装-xyz-vocalstudio)）：
+每个软件的 Release 里都有一个 zip 安装包。PaperReader、TeXFlow 和 FanPilot 的同时支持 Apple 芯片和 Intel，VocalStudio 的只支持 Apple 芯片：
 
 | 软件 | 下载 |
 |---|---|
 | XYZ PaperReader | [Releases › 最新版](https://github.com/jasminethurder/XYZ-PaperReader/releases/latest)（`XYZ-PaperReader-版本号-macOS-universal.zip`） |
 | XYZ TeXFlow | [XYZ-TeXFlow.zip](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest/download/XYZ-TeXFlow.zip) |
 | XYZ FanPilot | [XYZ-FanPilot.zip](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest/download/XYZ-FanPilot.zip) |
+| XYZ VocalStudio | [XYZ-VocalStudio.zip](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest/download/XYZ-VocalStudio.zip)（只支持 Apple 芯片） |
 
 1. 解压后把应用拖进“应用程序”文件夹。
 2. 这些应用没有经过 Apple 公证。第一次打开被系统拦下时，打开“系统设置 → 隐私与安全性”，在页面下方点“仍要打开”。如果提示“已损坏”，在终端运行下面的命令后再打开：
 
    ```bash
-   xattr -dr com.apple.quarantine "/Applications/XYZ PaperReader.app" "/Applications/XYZ TeXFlow.app" "/Applications/XYZ FanPilot.app"
+   xattr -dr com.apple.quarantine "/Applications/XYZ PaperReader.app" "/Applications/XYZ TeXFlow.app" "/Applications/XYZ FanPilot.app" "/Applications/XYZ VocalStudio.app"
    ```
 
-3. 以后不用再手动下载：这三个软件每天会检查一次更新，有新版本时点“立即更新”，会自动下载、校验、替换并重新打开。
+3. 以后不用再手动下载：四个软件每天会检查一次更新，有新版本时点“立即更新”，会自动下载、校验、替换并重新打开。VocalStudio 从 1.1.0 起才有一键更新，之前从源码构建的 1.0.0 要手动换一次，工程、预设和设置都会保留。
 
 <details>
-<summary><b>让 Codex 帮你装</b>（把这段提示词发给另一台 Mac 上的 Codex；只装有 Release 的三个软件）</summary>
+<summary><b>让 Codex 帮你装</b>（把这段提示词发给另一台 Mac 上的 Codex）</summary>
 
 ```text
-帮我在这台 Mac 上安装 XYZ 系列的三个软件。它们都在公开的 GitHub 仓库里，每个仓库最新的 Release 里都有一个同时支持 Apple 芯片和 Intel 的 zip 安装包：
+帮我在这台 Mac 上安装 XYZ 系列的四个软件。它们都在公开的 GitHub 仓库里，每个仓库最新的 Release 里都有一个 zip 安装包；XYZ VocalStudio 的只支持 Apple 芯片，其余三个同时支持 Apple 芯片和 Intel：
 - XYZ PaperReader：https://github.com/jasminethurder/XYZ-PaperReader
 - XYZ TeXFlow：https://github.com/jasminethurder/XYZ-TeXFlow
 - XYZ FanPilot：https://github.com/jasminethurder/XYZ-FanPilot
+- XYZ VocalStudio：https://github.com/jasminethurder/XYZ-VocalStudio
 
 请按下面的步骤做：
-1. 用 sw_vers 确认 macOS 是 14 或更高版本；版本不够就停下来告诉我。
-2. 对每个仓库，从 https://api.github.com/repos/jasminethurder/<仓库名>/releases/latest 找到 .zip 安装包（TeXFlow 和 FanPilot 的 Release 里还各有一个 update.json，那是给自动更新用的，不用下载），下载到一个新建的临时目录，用 ditto -x -k 解压。
+1. 用 sw_vers 确认 macOS 是 14 或更高版本；版本不够就停下来告诉我。再用 uname -m 看是不是 Apple 芯片（arm64）；不是的话跳过 XYZ VocalStudio，并告诉我。
+2. 对每个仓库，从 https://api.github.com/repos/jasminethurder/<仓库名>/releases/latest 找到 .zip 安装包（TeXFlow、FanPilot 和 VocalStudio 的 Release 里还各有一个 update.json，那是给自动更新用的，不用下载），下载到一个新建的临时目录，用 ditto -x -k 解压。
 3. 把解压出来的 .app 原样复制到 /Applications，不要改名。如果 /Applications 里已经有同一个软件的旧版（包括改名前的 "Paper Reader.app"、"TeXFlow.app"、"FanPilot.app"），先退出它，再把旧版移到废纸篓，不要直接删除。
 4. 这些应用没有经过 Apple 公证。复制完后对每个 .app 运行 xattr -dr com.apple.quarantine，再用 open 打开一次，确认能正常启动。
 5. 只有在某个安装包下载失败或打不开时，才改为 git clone 那个仓库，按它 README 里“从源码构建”一节构建，再把 build/ 里生成的 .app 复制到 /Applications。构建需要 Command Line Tools；没装的话告诉我运行 xcode-select --install，不要替我点安装窗口。
 6. 不要替我输入任何密码。XYZ FanPilot 控制风扇需要安装一个特权助手：打开应用后，告诉我去概览页点“安装助手”，管理员密码由我自己输入。
-7. 依赖只检查、不安装：看看有没有 TeX（latexmk、xelatex）和 Codex 命令行（codex），然后告诉我缺什么、怎么装，由我决定装不装。PaperReader 和 TeXFlow 生成 PDF 需要 TeX，AI 功能需要 Codex。
+7. 依赖只检查、不安装：看看有没有 TeX（latexmk、xelatex）和 Codex 命令行（codex），然后告诉我缺什么、怎么装，由我决定装不装。PaperReader 和 TeXFlow 生成 PDF 需要 TeX，AI 功能需要 Codex。XYZ VocalStudio 自动分离人声和伴奏要一个装了 Demucs 的 Python 环境，它不在安装包里：看看 ~/Library/Application Support/XYZ VocalStudio/Separator/runtime.json 在不在，不在的话告诉我按 VocalStudio README 的“人声/伴奏分离引擎”一节准备，由我决定。
 8. 最后列出每个应用的安装路径和版本号，以及还需要我手动做的事。
 ```
 
 </details>
-
-### 从源码安装 XYZ VocalStudio
-
-VocalStudio 还没有 Release，也没有自动更新。在 Apple 芯片的 Mac 上装好 Command Line Tools（`xcode-select --install`）后运行：
-
-```bash
-git clone https://github.com/jasminethurder/XYZ-VocalStudio.git
-cd XYZ-VocalStudio
-./scripts/build-app.sh install
-```
-
-它会构建并装到“应用程序”文件夹，旧版先移到废纸篓。以后更新就在这个文件夹里 `git pull`，再运行一次 `./scripts/build-app.sh install`。人声/伴奏分离要的 Demucs 环境按[它的 README](https://github.com/jasminethurder/XYZ-VocalStudio#人声伴奏分离引擎) 准备一次。
 
 ## 系统要求
 
