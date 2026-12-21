@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-  <img src="assets/banner-light.jpg" width="100%" alt="XYZ Suite: XYZ PaperReader, XYZ TeXFlow, XYZ FanPilot and XYZ VocalStudio">
+  <img src="assets/banner-light.jpg" width="100%" alt="XYZ Suite: XYZ PaperReader, XYZ TeXFlow, XYZ FanPilot, XYZ VocalStudio and XYZ ScreenPilot">
 </picture>
 
 [简体中文](README.md) · **English**
@@ -99,7 +99,7 @@ VocalStudio needs Apple silicon. Vocal/backing separation uses the open-source D
   <img src="assets/screenpilot-light.png" alt="Screenshot: the XYZ ScreenPilot main window, with the display arrangement on top and brightness, sharpness and resolution for each display below (demo data)">
 </picture>
 
-- **Crisp mode (高清渲染)**: renders at twice the pixels and scales down to the panel, so text stays sharp at every “looks like” size, not just the few HiDPI sizes macOS offers.
+- **Crisp mode (高清渲染)**: renders at twice the pixels and scales down to the panel, so text stays sharp at every “looks like” size, not just the few HiDPI sizes macOS offers; dual-4K 32:9 ultrawides can use 5120 × 1440.
 - **Sharpness you can see**: every resolution shows whether it will blur and how large text gets, with a magnifier to compare.
 - **Brightness and contrast**: drives the backlight over DDC/CI, falls back to software dimming, and can link several displays.
 - **Arrangement**: drag displays, shown with their wallpapers, and they snap together; set the main display in one click.

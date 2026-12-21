@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-  <img src="assets/banner-light.jpg" width="100%" alt="XYZ 全家桶：XYZ PaperReader、XYZ TeXFlow、XYZ FanPilot、XYZ VocalStudio">
+  <img src="assets/banner-light.jpg" width="100%" alt="XYZ 全家桶：XYZ PaperReader、XYZ TeXFlow、XYZ FanPilot、XYZ VocalStudio、XYZ ScreenPilot">
 </picture>
 
 **简体中文** · [English](README.en.md)
@@ -97,7 +97,7 @@ VocalStudio 只支持 Apple 芯片。人声/伴奏分离用开源的 Demucs 模�
   <img src="assets/screenpilot-light.png" alt="截图：XYZ ScreenPilot 主窗口，上面是带壁纸的显示器排列图，下面是每台显示器的亮度、清晰度和分辨率（演示数据）">
 </picture>
 
-- **高清渲染**：按两倍像素渲染再缩到面板上，“看起来像”选哪个尺寸文字都清楚，不再只有系统给的几个 HiDPI 选项。
+- **高清渲染**：按两倍像素渲染再缩到面板上，“看起来像”选哪个尺寸文字都清楚，不再只有系统给的几个 HiDPI 选项；双 4K 拼接的 32:9 超宽屏能开到 5120 × 1440。
 - **清晰度看得见**：每个分辨率都标出会不会糊、文字多大，放大镜里直接对比。
 - **亮度和对比度**：外接显示器用 DDC/CI 直接调背光，不支持的可以软件调暗，多台能联动。
 - **排列**：在带壁纸的排列图里拖动吸附，一键设为主显示器。
