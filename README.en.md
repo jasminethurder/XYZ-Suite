@@ -7,8 +7,8 @@
 
 [简体中文](README.md) · **English**
 
-Four native macOS apps: read papers, write them, keep the Mac quiet while it works, and tune and mix your own singing.<br>
-All written in SwiftUI, free and open source, with one-click updates. VocalStudio runs on Apple silicon only; the other three are built for both Apple silicon and Intel.
+Five native macOS apps: read papers, write them, keep the Mac quiet while it works, tune and mix your own singing, and make external displays sharp.<br>
+All written in SwiftUI, free and open source, with one-click updates. VocalStudio and ScreenPilot run on Apple silicon only; the other three are built for both Apple silicon and Intel.
 
 [The apps](#the-apps) · [How they fit together](#how-they-fit-together) · [Install](#install) · [Requirements](#requirements) · [Build from source](#build-from-source)
 
@@ -24,6 +24,7 @@ All written in SwiftUI, free and open source, with one-click updates. VocalStudi
 | <a href="https://github.com/jasminethurder/XYZ-TeXFlow"><img src="assets/icon-texflow.png" width="64" alt="XYZ TeXFlow icon"></a> | **[XYZ TeXFlow](https://github.com/jasminethurder/XYZ-TeXFlow)** | LaTeX editor: source on the left, PDF on the right, compiled on save; compile errors explained in plain Chinese; Codex edits that you accept one by one | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-TeXFlow?label=&color=3B5BD9)](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-FanPilot"><img src="assets/icon-fanpilot.png" width="64" alt="XYZ FanPilot icon"></a> | **[XYZ FanPilot](https://github.com/jasminethurder/XYZ-FanPilot)** | Fan control and temperature monitor: an editable temperature → fan speed curve, lives in the menu bar, uses almost no power in the background | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-FanPilot?label=&color=3E8FA8)](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-VocalStudio"><img src="assets/icon-vocalstudio.png" width="64" alt="XYZ VocalStudio icon"></a> | **[XYZ VocalStudio](https://github.com/jasminethurder/XYZ-VocalStudio)** | Vocal tuning and mixing for your own singing: separates the voice from the backing track, fixes pitch, shapes the tone and reverb, and mixes it back in the style you like | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-VocalStudio?label=&color=3B75F5)](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest) |
+| <a href="https://github.com/jasminethurder/XYZ-ScreenPilot"><img src="assets/icon-screenpilot.png" width="64" alt="XYZ ScreenPilot icon"></a> | **[XYZ ScreenPilot](https://github.com/jasminethurder/XYZ-ScreenPilot)** | External display tool: sharp text at every resolution, hardware brightness over DDC, drag-to-arrange displays | [![Latest release](https://img.shields.io/github/v/release/jasminethurder/XYZ-ScreenPilot?label=&color=D9660F)](https://github.com/jasminethurder/XYZ-ScreenPilot/releases/latest) |
 
 ---
 
@@ -91,11 +92,26 @@ VocalStudio needs Apple silicon. Vocal/backing separation uses the open-source D
 
 **[Full description (Chinese) →](https://github.com/jasminethurder/XYZ-VocalStudio)**　·　**[Download](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest)**
 
+## <img src="assets/icon-screenpilot.png" width="34" align="top" alt=""> XYZ ScreenPilot
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screenpilot-dark.png">
+  <img src="assets/screenpilot-light.png" alt="Screenshot: the XYZ ScreenPilot main window, with the display arrangement on top and brightness, sharpness and resolution for each display below (demo data)">
+</picture>
+
+- **Crisp mode (高清渲染)**: renders at twice the pixels and scales down to the panel, so text stays sharp at every “looks like” size, not just the few HiDPI sizes macOS offers.
+- **Sharpness you can see**: every resolution shows whether it will blur and how large text gets, with a magnifier to compare.
+- **Brightness and contrast**: drives the backlight over DDC/CI, falls back to software dimming, and can link several displays.
+- **Arrangement**: drag displays, shown with their wallpapers, and they snap together; set the main display in one click.
+- **Hard to get stuck**: resolution and crisp mode changes revert after 15 seconds unless you confirm, and quitting restores the display.
+
+**[Full description (Chinese) →](https://github.com/jasminethurder/XYZ-ScreenPilot)**　·　**[Download](https://github.com/jasminethurder/XYZ-ScreenPilot/releases/latest)**
+
 ---
 
 ## How they fit together
 
-Read, annotate and cite papers in PaperReader, write your own in TeXFlow, and let FanPilot run the fans on your curve through long translations and builds. VocalStudio sits outside that chain: when you need a break, sing something, drop it in, and get it tuned and mixed.
+Read, annotate and cite papers in PaperReader, write your own in TeXFlow, and let FanPilot run the fans on your curve through long translations and builds. VocalStudio sits outside that chain: when you need a break, sing something, drop it in, and get it tuned and mixed. ScreenPilot looks after the external display all of it runs on.
 
 ```mermaid
 flowchart LR
@@ -107,19 +123,19 @@ flowchart LR
     TF -->|"compiled on save"| pdf(["your PDF"])
 ```
 
-| | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot | XYZ VocalStudio |
-|---|:-:|:-:|:-:|:-:|
-| One-click updates | ✅ | ✅ | ✅ | ✅ |
-| Apple silicon | ✅ | ✅ | ✅ | ✅ |
-| Intel | ✅ | ✅ not tested on hardware | ✅ not tested on hardware | not supported |
-| Needs TeX | to build the Chinese PDF | yes | — | — |
-| Needs Codex | for the AI features | for Codex chat (optional) | — | — |
-| Needs Demucs | — | — | — | to separate vocals, set up yourself |
-| Admin password | — | — | once, to install the fan helper | — |
+| | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot | XYZ VocalStudio | XYZ ScreenPilot |
+|---|:-:|:-:|:-:|:-:|:-:|
+| One-click updates | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Apple silicon | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Intel | ✅ | ✅ not tested on hardware | ✅ not tested on hardware | not supported | not supported |
+| Needs TeX | to build the Chinese PDF | yes | — | — | — |
+| Needs Codex | for the AI features | for Codex chat (optional) | — | — | — |
+| Needs Demucs | — | — | — | to separate vocals, set up yourself | — |
+| Admin password | — | — | once, to install the fan helper | — | — |
 
 ## Install
 
-Each app's latest release has one zip. PaperReader, TeXFlow and FanPilot are built for both Apple silicon and Intel; VocalStudio is for Apple silicon only:
+Each app's latest release has one zip. PaperReader, TeXFlow and FanPilot are built for both Apple silicon and Intel; VocalStudio and ScreenPilot are for Apple silicon only:
 
 | App | Download |
 |---|---|
@@ -127,19 +143,20 @@ Each app's latest release has one zip. PaperReader, TeXFlow and FanPilot are bui
 | XYZ TeXFlow | [XYZ-TeXFlow.zip](https://github.com/jasminethurder/XYZ-TeXFlow/releases/latest/download/XYZ-TeXFlow.zip) |
 | XYZ FanPilot | [XYZ-FanPilot.zip](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest/download/XYZ-FanPilot.zip) |
 | XYZ VocalStudio | [XYZ-VocalStudio.zip](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest/download/XYZ-VocalStudio.zip) (Apple silicon only) |
+| XYZ ScreenPilot | [XYZ-ScreenPilot.zip](https://github.com/jasminethurder/XYZ-ScreenPilot/releases/latest/download/XYZ-ScreenPilot.zip) (Apple silicon only) |
 
 1. Unzip and drag the app into Applications.
 2. The apps are not notarized by Apple. If macOS blocks one the first time, open System Settings → Privacy & Security and click “Open Anyway” near the bottom. If it says the app is damaged, run this in Terminal and open it again:
 
    ```bash
-   xattr -dr com.apple.quarantine "/Applications/XYZ PaperReader.app" "/Applications/XYZ TeXFlow.app" "/Applications/XYZ FanPilot.app" "/Applications/XYZ VocalStudio.app"
+   xattr -dr com.apple.quarantine "/Applications/XYZ PaperReader.app" "/Applications/XYZ TeXFlow.app" "/Applications/XYZ FanPilot.app" "/Applications/XYZ VocalStudio.app" "/Applications/XYZ ScreenPilot.app"
    ```
 
 3. After that there is nothing more to download by hand: each app checks for updates once a day, and 立即更新 (Update Now) downloads, verifies, replaces and reopens it. VocalStudio has one-click updates from 1.1.0; a 1.0.0 built from source has to be replaced by hand once, and projects, presets and settings are kept.
 
 ## Requirements
 
-- macOS 14 Sonoma or later; XYZ VocalStudio also needs Apple silicon.
+- macOS 14 Sonoma or later; XYZ VocalStudio and XYZ ScreenPilot also need Apple silicon.
 - **TeX**: needed by PaperReader to build the Chinese PDF and by TeXFlow to compile. [MacTeX](https://www.tug.org/mactex/) is recommended.
 - **Codex** (optional): PaperReader's translation, close reading and chat, and TeXFlow's Codex chat call models through the Codex on your Mac, using your own ChatGPT / Codex subscription. The ChatGPT desktop app is enough, or install it with `npm i -g @openai/codex`.
 - **XYZ FanPilot**: reading temperatures needs no permissions; controlling the fans needs a small helper that runs as root, installed once with your admin password.
@@ -147,17 +164,18 @@ Each app's latest release has one zip. PaperReader, TeXFlow and FanPilot are bui
 
 ## Build from source
 
-All four apps are Swift packages and need only Xcode or the Command Line Tools:
+All five apps are Swift packages and need only Xcode or the Command Line Tools:
 
 ```bash
 git clone https://github.com/jasminethurder/XYZ-PaperReader.git
 git clone https://github.com/jasminethurder/XYZ-TeXFlow.git
 git clone https://github.com/jasminethurder/XYZ-FanPilot.git
 git clone https://github.com/jasminethurder/XYZ-VocalStudio.git
+git clone https://github.com/jasminethurder/XYZ-ScreenPilot.git
 ```
 
 Each repository's README has the exact build, test and release commands.
 
 ## License
 
-The four apps and this repository are released under the [MIT License](LICENSE).
+The five apps and this repository are released under the [MIT License](LICENSE).
