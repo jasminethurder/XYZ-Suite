@@ -2,15 +2,15 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-  <img src="assets/banner-light.jpg" width="100%" alt="XYZ 全家桶：XYZ PaperReader、XYZ TeXFlow、XYZ FanPilot、XYZ VocalStudio、XYZ ScreenPilot">
+  <img src="assets/banner-light.jpg" width="100%" alt="XYZ 全家桶：XYZ PaperReader、XYZ TeXFlow、XYZ FanPilot、XYZ VocalStudio、XYZ ScreenPilot、XYZ LanXfer">
 </picture>
 
 **简体中文** · [English](README.en.md)
 
-五个原生 macOS 小工具，从读论文、写论文、让电脑安静地干活，到给自己唱的歌修音混音、把外接显示器调清楚。<br>
-都用 SwiftUI 写成，开源免费，有新版本时一键更新。VocalStudio 和 ScreenPilot 只支持 Apple 芯片，其余三个同时支持 Apple 芯片和 Intel。
+六个开源小工具，读写论文、调风扇、修歌声、调显示器，也能在电脑之间传文件。<br>
+前五个是用 SwiftUI 编写的 Mac 应用。新加入的 XYZ LanXfer 可以在 Mac 和 Windows 之间互传。
 
-[软件一览](#软件一览) · [怎么配合](#五个软件怎么配合) · [安装](#安装) · [系统要求](#系统要求) · [从源码构建](#从源码构建)
+[软件一览](#软件一览) · [怎么配合](#六个软件怎么配合) · [安装](#安装) · [系统要求](#系统要求) · [从源码构建](#从源码构建)
 
 </div>
 
@@ -23,6 +23,7 @@
 | <a href="https://github.com/jasminethurder/XYZ-FanPilot"><img src="assets/icon-fanpilot.png" width="64" alt="XYZ FanPilot 图标"></a> | **[XYZ FanPilot](https://github.com/jasminethurder/XYZ-FanPilot)** | 风扇控制与温度监控：可编辑的“温度 → 转速”曲线，菜单栏常驻，后台几乎不耗电 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-FanPilot?label=&color=3E8FA8)](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-VocalStudio"><img src="assets/icon-vocalstudio.png" width="64" alt="XYZ VocalStudio 图标"></a> | **[XYZ VocalStudio](https://github.com/jasminethurder/XYZ-VocalStudio)** | 唱歌修音混音：自动分开人声和伴奏，修音准、调音色、加混响，按喜欢的风格混好导出 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-VocalStudio?label=&color=3B75F5)](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-ScreenPilot"><img src="assets/icon-screenpilot.png" width="64" alt="XYZ ScreenPilot 图标"></a> | **[XYZ ScreenPilot](https://github.com/jasminethurder/XYZ-ScreenPilot)** | 外接显示器工具：让每个分辨率的文字都清楚，用 DDC 调亮度，拖动排列多台显示器 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-ScreenPilot?label=&color=D9660F)](https://github.com/jasminethurder/XYZ-ScreenPilot/releases/latest) |
+| <a href="https://github.com/jasminethurder/XYZ-LanXfer"><img src="assets/icon-lanxfer.png" width="64" alt="XYZ LanXfer"></a> | **[XYZ LanXfer](https://github.com/jasminethurder/XYZ-LanXfer)** | 局域网互传文件、文件夹、截图和文字，支持断点续传和离线排队，Mac 与 Windows 都能用 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-LanXfer?label=&color=2869F5)](https://github.com/jasminethurder/XYZ-LanXfer/releases/latest) |
 
 ---
 
@@ -105,11 +106,24 @@ VocalStudio 只支持 Apple 芯片。人声/伴奏分离用开源的 Demucs 模�
 
 **[完整介绍 →](https://github.com/jasminethurder/XYZ-ScreenPilot)**　·　**[下载](https://github.com/jasminethurder/XYZ-ScreenPilot/releases/latest)**
 
+## <img src="assets/icon-lanxfer.png" width="34" align="top" alt=""> XYZ LanXfer
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lanxfer-dark.png">
+  <img src="assets/lanxfer-light.png" alt="传输中心展示在线设备、实时速度、进度和收发记录，使用演示数据">
+</picture>
+
+- **跨平台互传**。两台电脑打开应用就能在局域网中发现彼此。拖入文件或文件夹，也能粘贴截图、发文字。
+- **传输中心**。查看进度、速度和收发记录，跨设备搜索。离线先排队，失败可重试。
+- **接收确认**。局域网直连默认逐次询问，使用明文 HTTP，请在可信网络内使用。跨网络可自行配置 SSH 中转。
+
+**[完整介绍 →](https://github.com/jasminethurder/XYZ-LanXfer)**　·　**[下载](https://github.com/jasminethurder/XYZ-LanXfer/releases/latest)**
+
 ---
 
-## 五个软件怎么配合
+## 六个软件怎么配合
 
-在 PaperReader 里读论文、记笔记、复制引用，到 TeXFlow 里写成论文；长时间翻译和编译时，FanPilot 按你设好的曲线控制风扇。VocalStudio 不在这条线上：写累了，唱一段，拖进去修好音、混好伴奏。ScreenPilot 管外接显示器，让这些窗口里的字都清楚。
+在 PaperReader 里读论文、记笔记、复制引用，到 TeXFlow 里写成论文；长时间翻译和编译时，FanPilot 按你设好的曲线控制风扇。VocalStudio 不在这条线上：写累了，唱一段，拖进去修好音、混好伴奏。ScreenPilot 管外接显示器，让这些窗口里的字都清楚。最后用 LanXfer 把论文 PDF 或混好的歌发到另一台电脑。
 
 ```mermaid
 flowchart LR
@@ -121,19 +135,20 @@ flowchart LR
     TF -->|"保存即编译"| pdf(["论文 PDF"])
 ```
 
-| | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot | XYZ VocalStudio | XYZ ScreenPilot |
-|---|:-:|:-:|:-:|:-:|:-:|
-| 一键更新 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Apple 芯片 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Intel | ✅ | ✅ 未实测 | ✅ 未实测 | 不支持 | 不支持 |
-| 需要 TeX | 生成中文 PDF 时需要 | 需要 | — | — | — |
-| 需要 Codex | AI 功能需要 | 对话功能需要（可选） | — | — | — |
-| 需要 Demucs | — | — | — | 分离人声和伴奏时需要，自己准备 | — |
-| 需要管理员密码 | — | — | 安装风扇助手时输入一次 | — | — |
+| | XYZ PaperReader | XYZ TeXFlow | XYZ FanPilot | XYZ VocalStudio | XYZ ScreenPilot | XYZ LanXfer |
+|---|:-:|:-:|:-:|:-:|:-:| :-: |
+| 一键更新 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Apple 芯片 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Intel | ✅ | ✅ 未实测 | ✅ 未实测 | 不支持 | 不支持 | ✅ 未实测 |
+| 需要 TeX | 生成中文 PDF 时需要 | 需要 | — | — | — | — |
+| 需要 Codex | AI 功能需要 | 对话功能需要（可选） | — | — | — | — |
+| 需要 Demucs | — | — | — | 分离人声和伴奏时需要，自己准备 | — | — |
+| 需要管理员密码 | — | — | 安装风扇助手时输入一次 | — | — | — |
+| Windows x64 | — | — | — | — | — | ✅ 未实测 |
 
 ## 安装
 
-每个软件的 Release 里都有一个 zip 安装包。PaperReader、TeXFlow 和 FanPilot 的同时支持 Apple 芯片和 Intel，VocalStudio 和 ScreenPilot 的只支持 Apple 芯片：
+前五个软件提供 ZIP 压缩包。LanXfer 提供两种 Mac 芯片对应的 DMG，以及 Windows x64 安装版和便携版。
 
 | 软件 | 下载 |
 |---|---|
@@ -142,33 +157,35 @@ flowchart LR
 | XYZ FanPilot | [XYZ-FanPilot.zip](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest/download/XYZ-FanPilot.zip) |
 | XYZ VocalStudio | [XYZ-VocalStudio.zip](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest/download/XYZ-VocalStudio.zip)（只支持 Apple 芯片） |
 | XYZ ScreenPilot | [XYZ-ScreenPilot.zip](https://github.com/jasminethurder/XYZ-ScreenPilot/releases/latest/download/XYZ-ScreenPilot.zip)（只支持 Apple 芯片） |
+| XYZ LanXfer | [macOS arm64 / x64 · Windows x64](https://github.com/jasminethurder/XYZ-LanXfer/releases/latest) |
 
-1. 解压后把应用拖进“应用程序”文件夹。
+1. 在 Mac 上解压 ZIP 或打开对应芯片的 DMG，把应用拖进“应用程序”。Windows 请运行 LanXfer 的 Setup 安装包，便携版需手动更新。
 2. 这些应用没有经过 Apple 公证。第一次打开被系统拦下时，打开“系统设置 → 隐私与安全性”，在页面下方点“仍要打开”。如果提示“已损坏”，在终端运行下面的命令后再打开：
 
    ```bash
    xattr -dr com.apple.quarantine "/Applications/XYZ PaperReader.app" "/Applications/XYZ TeXFlow.app" "/Applications/XYZ FanPilot.app" "/Applications/XYZ VocalStudio.app" "/Applications/XYZ ScreenPilot.app"
    ```
 
-3. 以后不用再手动下载：五个软件每天会检查一次更新，有新版本时点“立即更新”，会自动下载、校验、替换并重新打开。VocalStudio 从 1.1.0 起才有一键更新，之前从源码构建的 1.0.0 要手动换一次，工程、预设和设置都会保留。
+3. 六个软件的安装版默认每天检查一次更新，有新版本时点“立即更新”，会自动下载、校验、替换并重新打开。VocalStudio 从 1.1.0 起才有一键更新，之前从源码构建的 1.0.0 要手动换一次，工程、预设和设置都会保留。
 
 <details>
 <summary><b>让 Codex 帮你装</b>（把这段提示词发给另一台 Mac 上的 Codex）</summary>
 
 ```text
-帮我在这台 Mac 上安装 XYZ 系列的五个软件。它们都在公开的 GitHub 仓库里，每个仓库最新的 Release 里都有一个 zip 安装包；XYZ VocalStudio 和 XYZ ScreenPilot 的只支持 Apple 芯片，其余三个同时支持 Apple 芯片和 Intel：
+帮我在这台 Mac 上安装 XYZ 系列的六个软件。VocalStudio 和 ScreenPilot 只支持 Apple 芯片，LanXfer 要按芯片选 DMG，其他三个使用通用 ZIP。
 - XYZ PaperReader：https://github.com/jasminethurder/XYZ-PaperReader
 - XYZ TeXFlow：https://github.com/jasminethurder/XYZ-TeXFlow
 - XYZ FanPilot：https://github.com/jasminethurder/XYZ-FanPilot
 - XYZ VocalStudio：https://github.com/jasminethurder/XYZ-VocalStudio
 - XYZ ScreenPilot：https://github.com/jasminethurder/XYZ-ScreenPilot
+- XYZ LanXfer：https://github.com/jasminethurder/XYZ-LanXfer
 
 请按下面的步骤做：
 1. 用 sw_vers 确认 macOS 是 14 或更高版本；版本不够就停下来告诉我。再用 uname -m 看是不是 Apple 芯片（arm64）；不是的话跳过 XYZ VocalStudio 和 XYZ ScreenPilot，并告诉我。
-2. 对每个仓库，从 https://api.github.com/repos/jasminethurder/<仓库名>/releases/latest 找到 .zip 安装包（TeXFlow、FanPilot、VocalStudio 和 ScreenPilot 的 Release 里还各有一个 update.json，那是给自动更新用的，不用下载），下载到一个新建的临时目录，用 ditto -x -k 解压。
-3. 把解压出来的 .app 原样复制到 /Applications，不要改名。如果 /Applications 里已经有同一个软件的旧版（包括改名前的 "Paper Reader.app"、"TeXFlow.app"、"FanPilot.app"），先退出它，再把旧版移到废纸篓，不要直接删除。
+2. 对 LanXfer 从最新 Release 下载匹配芯片的 -arm64.dmg 或 -x64.dmg，挂载后按第 3 步复制应用，完成后卸载镜像。对其余仓库，从 https://api.github.com/repos/jasminethurder/<仓库名>/releases/latest 找到 .zip 安装包（TeXFlow、FanPilot、VocalStudio 和 ScreenPilot 的 Release 里还各有一个 update.json，那是给自动更新用的，不用下载），下载到一个新建的临时目录，用 ditto -x -k 解压。
+3. 把解压或挂载后得到的 .app 原样复制到 /Applications，不要改名。如果 /Applications 里已经有同一个软件的旧版（包括改名前的 "Paper Reader.app"、"TeXFlow.app"、"FanPilot.app" 和 "LanXfer.app"），先退出它，再把旧版移到废纸篓，不要直接删除。
 4. 这些应用没有经过 Apple 公证。复制完后对每个 .app 运行 xattr -dr com.apple.quarantine，再用 open 打开一次，确认能正常启动。
-5. 只有在某个安装包下载失败或打不开时，才改为 git clone 那个仓库，按它 README 里“从源码构建”一节构建，再把 build/ 里生成的 .app 复制到 /Applications。构建需要 Command Line Tools；没装的话告诉我运行 xcode-select --install，不要替我点安装窗口。
+5. LanXfer 源码构建需要 Node.js 和 npm，应用在 dist 目录。其他软件只有在某个安装包下载失败或打不开时，才改为 git clone 那个仓库，按它 README 里“从源码构建”一节构建，再把 build/ 里生成的 .app 复制到 /Applications。构建需要 Command Line Tools；没装的话告诉我运行 xcode-select --install，不要替我点安装窗口。
 6. 不要替我输入任何密码。XYZ FanPilot 控制风扇需要安装一个特权助手：打开应用后，告诉我去概览页点“安装助手”，管理员密码由我自己输入。
 7. 依赖只检查、不安装：看看有没有 TeX（latexmk、xelatex）和 Codex 命令行（codex），然后告诉我缺什么、怎么装，由我决定装不装。PaperReader 和 TeXFlow 生成 PDF 需要 TeX，AI 功能需要 Codex。XYZ VocalStudio 自动分离人声和伴奏要一个装了 Demucs 的 Python 环境，它不在安装包里：看看 ~/Library/Application Support/XYZ VocalStudio/Separator/runtime.json 在不在，不在的话告诉我按 VocalStudio README 的“人声/伴奏分离引擎”一节准备，由我决定。
 8. 最后列出每个应用的安装路径和版本号，以及还需要我手动做的事。
@@ -178,16 +195,17 @@ flowchart LR
 
 ## 系统要求
 
-- macOS 14 Sonoma 或更高版本；XYZ VocalStudio 和 XYZ ScreenPilot 还需要 Apple 芯片。
+- XYZ LanXfer 支持 macOS 13 及以上和 Windows x64。
+- 其他软件需要 macOS 14 Sonoma 或更高版本。XYZ VocalStudio 和 XYZ ScreenPilot 还需要 Apple 芯片。
 - **TeX**：PaperReader 生成中文 PDF、TeXFlow 编译都需要。推荐安装 [MacTeX](https://www.tug.org/mactex/)。
 - **Codex**（可选）：PaperReader 的翻译、精读、对话和 TeXFlow 的 Codex 对话通过本机的 Codex 调用模型，用的是你自己的 ChatGPT / Codex 订阅。装了 ChatGPT 桌面版就能用，也可以运行 `npm i -g @openai/codex` 安装。
 - **XYZ FanPilot**：读取温度不需要任何权限；控制风扇需要安装一个以 root 运行的小助手，安装时输入一次管理员密码。
 - **XYZ VocalStudio**：人声/伴奏分离用开源的 Demucs 模型，在本机的 Python 里运行，Apple 芯片会用 GPU 加速。Python 环境和模型不随软件分发，要按[它的 README](https://github.com/jasminethurder/XYZ-VocalStudio#人声伴奏分离引擎) 自己准备一次；没有分离引擎时，仍然可以导入干声，或者分别导入人声和伴奏。
-- 五个软件的界面都是简体中文。
+- 六个软件的界面都是简体中文。
 
 ## 从源码构建
 
-五个软件都是 Swift Package，只需要 Xcode 或 Command Line Tools：
+前五个软件使用 Swift Package，需要 Xcode 或 Command Line Tools。LanXfer 使用 Electron 和 Preact，在其目录下用 Node.js 22.12+ 执行 `npm ci`、`npm start`。
 
 ```bash
 git clone https://github.com/jasminethurder/XYZ-PaperReader.git
@@ -195,10 +213,11 @@ git clone https://github.com/jasminethurder/XYZ-TeXFlow.git
 git clone https://github.com/jasminethurder/XYZ-FanPilot.git
 git clone https://github.com/jasminethurder/XYZ-VocalStudio.git
 git clone https://github.com/jasminethurder/XYZ-ScreenPilot.git
+git clone https://github.com/jasminethurder/XYZ-LanXfer.git
 ```
 
 具体的构建、测试和发布命令见各仓库 README 的“从源码构建”一节（VocalStudio 的在“安装”一节里）。
 
 ## 许可证
 
-五个软件和本仓库都使用 [MIT 许可证](LICENSE)。
+六个软件和本仓库都使用 [MIT 许可证](LICENSE)。
