@@ -23,7 +23,7 @@
 | <a href="https://github.com/jasminethurder/XYZ-FanPilot"><img src="assets/icon-fanpilot.png" width="64" alt="XYZ FanPilot 图标"></a> | **[XYZ FanPilot](https://github.com/jasminethurder/XYZ-FanPilot)** | 风扇控制与温度监控：可编辑的“温度 → 转速”曲线，菜单栏常驻，后台几乎不耗电 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-FanPilot?label=&color=3E8FA8)](https://github.com/jasminethurder/XYZ-FanPilot/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-VocalStudio"><img src="assets/icon-vocalstudio.png" width="64" alt="XYZ VocalStudio 图标"></a> | **[XYZ VocalStudio](https://github.com/jasminethurder/XYZ-VocalStudio)** | 唱歌修音混音：自动分开人声和伴奏，修音准、调音色、加混响，按喜欢的风格混好导出 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-VocalStudio?label=&color=3B75F5)](https://github.com/jasminethurder/XYZ-VocalStudio/releases/latest) |
 | <a href="https://github.com/jasminethurder/XYZ-ScreenPilot"><img src="assets/icon-screenpilot.png" width="64" alt="XYZ ScreenPilot 图标"></a> | **[XYZ ScreenPilot](https://github.com/jasminethurder/XYZ-ScreenPilot)** | 外接显示器工具：让每个分辨率的文字都清楚，用 DDC 调亮度，拖动排列多台显示器 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-ScreenPilot?label=&color=D9660F)](https://github.com/jasminethurder/XYZ-ScreenPilot/releases/latest) |
-| <a href="https://github.com/jasminethurder/XYZ-LanXfer"><img src="assets/icon-lanxfer.png" width="64" alt="XYZ LanXfer"></a> | **[XYZ LanXfer](https://github.com/jasminethurder/XYZ-LanXfer)** | 局域网互传文件、文件夹、截图和文字，支持断点续传和离线排队，Mac 与 Windows 都能用 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-LanXfer?label=&color=2869F5)](https://github.com/jasminethurder/XYZ-LanXfer/releases/latest) |
+| <a href="https://github.com/jasminethurder/XYZ-LanXfer"><img src="assets/icon-lanxfer.png" width="64" alt="XYZ LanXfer"></a> | **[XYZ LanXfer](https://github.com/jasminethurder/XYZ-LanXfer)** | 局域网互传文件、文件夹、截图和文字，支持在线直传和断点续传，Mac 与 Windows 都能用 | [![最新版本](https://img.shields.io/github/v/release/jasminethurder/XYZ-LanXfer?label=&color=2869F5)](https://github.com/jasminethurder/XYZ-LanXfer/releases/latest) |
 
 ---
 
@@ -114,8 +114,8 @@ VocalStudio 只支持 Apple 芯片。人声/伴奏分离用开源的 Demucs 模�
 </picture>
 
 - **跨平台互传**。两台电脑打开应用就能在局域网中发现彼此。拖入文件或文件夹，也能粘贴截图、发文字。
-- **传输中心**。查看进度、速度和收发记录，跨设备搜索。离线先排队，失败可重试。
-- **接收确认**。局域网直连默认逐次询问，使用明文 HTTP，请在可信网络内使用。跨网络可自行配置 SSH 中转。
+- **传输中心**。查看进度、速度和收发记录，跨设备搜索。只发给在线设备，失败后可手动重试。
+- **接收确认**。默认自动接收，打开左下角的「接收前确认」可逐次询问。局域网直连使用明文 HTTP，请在可信网络内使用。跨网络可自行配置 SSH 中转。
 
 **[完整介绍 →](https://github.com/jasminethurder/XYZ-LanXfer)**　·　**[下载](https://github.com/jasminethurder/XYZ-LanXfer/releases/latest)**
 

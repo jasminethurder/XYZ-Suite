@@ -116,8 +116,8 @@ VocalStudio needs Apple silicon. Vocal/backing separation uses the open-source D
 </picture>
 
 - **Send across devices.** Open the app on both computers. Drag in files or folders, paste a screenshot or send a message.
-- **Follow each transfer.** See progress, search across devices, retry a failed send and queue items for an offline device.
-- **Control what comes in.** Direct transfers ask first by default. Use a trusted LAN because the direct protocol is unencrypted. An optional SSH relay works across networks.
+- **Follow each transfer.** Check progress, search across devices and retry a failed send. Group sends skip offline devices.
+- **Control what comes in.** Devices receive files automatically by default. Turn on the sidebar switch to review each request. Use a trusted LAN because the direct protocol is unencrypted. An optional SSH relay works across networks.
 
 **[Full description →](https://github.com/jasminethurder/XYZ-LanXfer/blob/main/README.en.md)**　·　**[Download](https://github.com/jasminethurder/XYZ-LanXfer/releases/latest)**
 
